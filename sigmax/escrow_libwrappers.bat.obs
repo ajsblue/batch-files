@@ -1,0 +1,32 @@
+setlocal
+
+set script_dir=%~dp0
+call "%script_dir%\_escrow.bat"
+
+rem set DESTINATION_DIR=C:\escrow_deposit\
+rem set CLONE_DIR=C:\escrow_deposit_clone\
+
+set VALAPP_PROD_BRANCH=release/2.0.0
+set VALAPP_REPO_URL=https://tfs.sigmax.nl/tfs/Sigmax/Openbaar%%20Vervoer/_git/ValidatorApp
+
+if exist %DESTINATION_DIR% rmdir /S /Q %DESTINATION_DIR%
+if exist %CLONE_DIR% rmdir /S /Q %CLONE_DIR%
+
+mkdir %DESTINATION_DIR%
+mkdir %CLONE_DIR%
+
+c:
+cd %CLONE_DIR%
+
+git clone --branch %VALAPP_PROD_BRANCH% %VALAPP_REPO_URL%
+
+cd %CLONE_DIR%ValidatorApp
+
+git archive --format zip --output %DESTINATION_DIR%ValidatorApp.zip %VALAPP_PROD_BRANCH%
+
+cd \
+
+rmdir /S /Q %CLONE_DIR%
+
+
+

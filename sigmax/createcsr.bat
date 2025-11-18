@@ -1,0 +1,1 @@
+openssl req -newkey rsa:2048 -keyout %1.key -out %1.csr -subj "/CN=%1"

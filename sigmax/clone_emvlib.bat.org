@@ -1,0 +1,18 @@
+@echo off
+
+rem _emvlib.bat files at this level are used by lex for development purposes. 
+
+rem This batch file clones or updates the %repo_name% %active_branch%.
+
+setlocal
+
+set script_dir=%~dp0
+call "%script_dir%\_common_emvlib.bat"
+
+if exist "%repo_path%" "%script_dir%\update_emvlib.bat"
+
+echo Clone a fresh copy of %repo_name% %active_branch% branch.
+
+git clone --branch=%active_branch% -- https://tfs.sigmax.nl/tfs/Sigmax/Openbaar%%20Vervoer/_git/%repo_name% "%repo_path%"
+if errorlevel 1 pause
+

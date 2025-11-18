@@ -1,0 +1,1 @@
+git clone --branch %1 %2

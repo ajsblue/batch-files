@@ -1,0 +1,1 @@
+curl https://schelhaas.net 2>&1 | findstr /I /C:%1 && curl --silent "http://watchdog.uxi.nl/watchdog.php?act=set&sec=sigmax&name=RET-TAPBRIDGE-ACC&state=online&exp=0:06" || curl --silent "http://watchdog.uxi.nl/watchdog.php?act=set&sec=sigmax&name=RET-TAPBRIDGE-ACC&state=offline&exp=0:00"

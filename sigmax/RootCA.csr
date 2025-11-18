@@ -1,0 +1,20 @@
+req]
+default_bits = 4096
+prompt = no
+default_md = sha256
+req_extensions = req_ext
+distinguished_name = dn
+
+[ dn ]
+C=NL
+ST=OV
+L=Enschde
+O=PublicTransport
+OU=CodeSigner
+CN=*.sigmax.nl
+
+[ req_ext ]
+subjectAltName = @alt_names
+
+[ alt_names ]
+DNS.1 = *.sigmax.nl

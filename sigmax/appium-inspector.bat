@@ -1,0 +1,1 @@
+appium --use-plugins=inspector
