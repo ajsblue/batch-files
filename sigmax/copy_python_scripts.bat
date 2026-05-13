@@ -1,1 +1,1 @@
-robocopy \\sigmax2000.local\dfs\users\albert-jan\python\ c:\scripts\python
+robocopy \\sigmax2000.local\dfs\users\albert-jan\python\ 

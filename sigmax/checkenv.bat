@@ -1,0 +1,1 @@
+adbedit.bat /sdcard/Android/data/nl.sigmax.pt.ovpocket/files/Config/Environment.xml
